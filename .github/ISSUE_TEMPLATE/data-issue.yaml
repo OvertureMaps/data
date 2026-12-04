@@ -39,7 +39,7 @@ body:
     id: skillset
     attributes:
       label: Skillset
-      description: Primary skill needed to complete this task. Used to populate the organization-level `Skillset` field during triage. Optional - leave blank if none of these options describe the needed skillset.
+      description: Primary skill needed to complete this task. Used to populate the organization-level `Skillset` field during triage.
       options:
         - data analysis
         - data science
