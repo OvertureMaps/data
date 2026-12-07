@@ -1,0 +1,51 @@
+name: Data Issue
+description: Report or track an issue with Overture data.
+type: Bug
+projects: ["OvertureMaps/84"]
+labels: ["data issue"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: A concise, human-readable description of what is wrong or missing, who it affects, and why it matters now. A few sentences, no solution detail.
+      placeholder: What is wrong or missing, who it affects, and why it matters now
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      description: What you expected to see in the data instead.
+      placeholder: What the data should show
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      description: Primary theme or platform impacted. Used to populate the organization-level `Scope` field during triage.
+      options:
+        - Addresses
+        - Base
+        - Buildings
+        - Divisions
+        - Places
+        - Transportation
+        - Multi-theme or Platform
+    validations:
+      required: true
+  - type: dropdown
+    id: skillset
+    attributes:
+      label: Skillset
+      description: Primary skill needed to complete this task. Used to populate the organization-level `Skillset` field during triage.
+      options:
+        - data analysis
+        - data science
+        - dev ops
+        - engineering
+        - product
+      default: 0
+    validations:
+      required: false
