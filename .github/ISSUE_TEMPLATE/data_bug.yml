@@ -1,6 +1,6 @@
 name: Data Bug Report
 description: Report a problem with a feature in an Overture data release.
-labels: ["bug"]
+labels: ["bug", "data issue"]
 body:
   - type: markdown
     attributes:
